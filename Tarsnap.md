@@ -1,12 +1,14 @@
 ![Tarsnap logo](http://www.tarsnap.com/header.png)
 
-The Tarsnap frontend is an open source cross-platform Graphical User Interface for the popular Tarsnap backup service, that's easy to use, light and as open as the Tarsnap command line client itself.
+### Overview
 
-While the original Tarsnap command line client is mainly oriented towards server and scripted backups, facilitating workflows from inside a terminal, the GUI frontend application allows the user of a desktop operating system to easily back up important files and directories using a lean and no-fuss interface using the same power, flexibility and cost effectiveness of the Tarsnap service.
+The Tarsnap frontend is an open source cross-platform Graphical User Interface for the popular Tarsnap backup service, that's easy to use, light and open as the Tarsnap command line client itself.
 
-The application is written with the help of Qt 5.0 SDK and uses the Tarsnap command line program. Thus both are required to be installed on your system for you to use the UI.
+While the original Tarsnap command line client is oriented towards server and scripted backups, facilitating workflows from inside a terminal, the GUI frontend application allows the desktop user to easily back up important files and directories using a lean and no-fuss interface while benefiting from the same power, flexibility, openness and cost effectiveness that the Tarsnap service implies and provides.
 
-For help on installing the Tarsnap command line client visit [tarsnap.com](https://www.tarsnap.com/download.html). For the Qt SDK read the INSTALL distribution file in the application repository.
+The application is written with the help of Qt 5.0 SDK and uses the Tarsnap command line program under the hood. Thus both are required to be installed on your system for you to use the app.
+
+For help on installing the Tarsnap command line client programs visit [tarsnap.com](https://www.tarsnap.com/download.html). For the Qt SDK read the INSTALL distribution file in the application repository.
 
 Currently there are no prebuilt packages available for either the Tarsnap command line programs nor the GUI. This might change in the near future. Follow the instructions in the INSTALL file to build the application for your system.
 
@@ -18,7 +20,7 @@ Tarsnap is confirmed to work fine on the following platforms:
 * Linux Mint 17.1 Cinnamon
 * Debian 8 Jessie
 
-While there's nothing stopping you from building the application on Windows too(it should be possible without much fuss), we're not currently considering Windows as one of our primary targets. This might change in the future, once we have an official support plan for the command line client first.
+While there's nothing stopping you from building and using the application on Windows(it should be possible without much tinkering), we're not currently considering Windows as one of our primary targets. This might change in the future, once we have an official support plan for the command line client first(one must use Cygwin currently).
 
 The application has five main tabs, of which, the first three are of particular importance:
 
@@ -26,11 +28,16 @@ The application has five main tabs, of which, the first three are of particular 
 2. The **Archives** tab lists all of the archives that have been created using the current machine key. You can inspect, restore and delete archives from this view.
 3. The **Jobs** tab. A job is a predefined set of directories and files, as well as preferences, that you know are going to be backed up regularly. This could be your work folder, Documents, Pictures, a CV document or funny cats collection. There's no way to schedule automatic backups at this point, though we are working towards a simple solution for that, so in order to backup a job or all of your jobs, you have to open the application and attend to that manually.
 
-The other panes are Settings and Help, which are quite obvious in what they expose.
+The other panes are Settings and Help, which are hopefully obvious enough in what they expose.
 
 ### FAQ
 
 Q: How do I back up files owned by the super user (root or admin)?
+
 A: This is most easily achieved launching the app using the sudo command. However there's one distribution specific caveat that you should be aware of. Ubuntu for e.g. will maintain the regular user's $HOME directory environment variable upon sudo and thus the sudo'ed Tarsnap will use your existing user profile(the prefs and the jobs). Most other distributions don't do that, they clear the environment variables before launching the sudo'ed Tarsnap and you'll be presented with the Setup Wizard to define a new profile for the super user. In order to suppress that behavior(unless you do want to have a separate profile for root) you have to call sudo with the -E parameter. Example: sudo -E ./tarsnap-gui;
 
-Screenshots:
+Q: I found a bug and I have details, where should I report them.
+
+A: Please use either [GitHub issues](https://github.com/Tarsnap/tarsnap-gui/issues) or the [tarsnap-users](http://www.tarsnap.com/lists.html) mail list. The first avenue is the preferred one.
+
+### Screenshots:
