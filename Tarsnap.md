@@ -24,6 +24,13 @@ The application has five main tabs, of which, the first three are of particular 
 
 1. The **Backup** tab allows you to quickly add files and directories to backup on demand. This action is a one shot, kind of like a drop bin, for quickly putting important stuff to rest on Tarsnap.
 2. The **Archives** tab lists all of the archives that have been created using the current machine key. You can inspect, restore and delete archives from this view.
-3. The **Jobs** tab. A job is a predefined set of directories and files, as well as preferences, that you know are going to be backed up regularly. This could be your work folder, Documents, Pictures, a CV document or funny cats collection. There's no way to schedule automatic backups at this point, though we are working towards a simple solution for that, so in order to backup a job or all of your jobs, you have to open the application and initiate that manually.
+3. The **Jobs** tab. A job is a predefined set of directories and files, as well as preferences, that you know are going to be backed up regularly. This could be your work folder, Documents, Pictures, a CV document or funny cats collection. There's no way to schedule automatic backups at this point, though we are working towards a simple solution for that, so in order to backup a job or all of your jobs, you have to open the application and attend to that manually.
 
 The other panes are Settings and Help, which are quite obvious in what they expose.
+
+### FAQ
+
+Q: How do I back up files owned by the super user (root or admin)?
+A: This is most easily achieved launching the app using the sudo command. However there's one distribution specific caveat that you should be aware of. Ubuntu for e.g. will maintain the regular user's $HOME directory environment variable upon sudo and thus the sudo'ed Tarsnap will use your existing user profile(the prefs and the jobs). Most other distributions don't do that, they clear the environment variables before launching the sudo'ed Tarsnap and you'll be presented with the Setup Wizard to define a new profile for the super user. In order to suppress that behavior(unless you do want to have a separate profile for root) you have to call sudo with the -E parameter. Example: sudo -E ./tarsnap-gui;
+
+Screenshots:
