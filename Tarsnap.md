@@ -41,3 +41,11 @@ Q: I found a bug and I have details, where should I report them.
 A: Please use either [GitHub issues](https://github.com/Tarsnap/tarsnap-gui/issues) or the [tarsnap-users](http://www.tarsnap.com/lists.html) mail list. The first avenue is the preferred one.
 
 ### Screenshots:
+
+![](https://www.dropbox.com/s/y58qunnw877et7o/Tarsnap-v0.5-OSX-Yosemite-1.png?raw=1)
+![](https://www.dropbox.com/s/p0bq9yk9y4uy4zm/Tarsnap-v0.5-OSX-Yosemite-2.png?raw=1)
+![](https://www.dropbox.com/s/3uc43stpftjx7ks/Tarsnap-v0.5-OSX-Yosemite-3.png?raw=1)
+![](https://www.dropbox.com/s/66nx24w13t0ceql/Tarsnap-v0.5-OSX-Yosemite-4.png?raw=1)
+![](https://www.dropbox.com/s/zdjc9ar6ramxeyg/Tarsnap-v0.5-OSX-Yosemite-5.png?raw=1)
+![](https://www.dropbox.com/s/4h7jj3o2id1wsji/Tarsnap-v0.5-Ubuntu-15.04-1.png?raw=1)
+![](https://www.dropbox.com/s/lx9bdjqgz3046ei/Tarsnap-v0.5-Ubuntu-15.04-2.png?raw=1)
