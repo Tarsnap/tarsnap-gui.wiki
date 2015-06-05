@@ -1,0 +1,29 @@
+![Tarsnap logo](http://www.tarsnap.com/header.png)
+
+The Tarsnap frontend is an open source cross-platform Graphical User Interface for the popular Tarsnap backup service, that's easy to use, light and as open as the Tarsnap command line client itself.
+
+While the original Tarsnap command line client is mainly oriented towards server and scripted backups, facilitating workflows from inside a terminal, the GUI frontend application allows the user of a desktop operating system to easily back up important files and directories using a lean and no-fuss interface using the same power, flexibility and cost effectiveness of the Tarsnap service.
+
+The application is written with the help of Qt 5.0 SDK and uses the Tarsnap command line program. Thus both are required to be installed on your system for you to use the UI.
+
+For help on installing the Tarsnap command line client visit [tarsnap.com](https://www.tarsnap.com/download.html). For the Qt SDK read the INSTALL distribution file in the application repository.
+
+Currently there are no prebuilt packages available for either the Tarsnap command line programs nor the GUI. This might change in the near future. Follow the instructions in the INSTALL file to build the application for your system.
+
+Tarsnap is confirmed to work fine on the following platforms:
+* OS X Yosemite
+* FreeBSD 10.1
+* Ubuntu 15.04 Vivid
+* Ubuntu 14.04.2 LTS Trusty
+* Linux Mint 17.1 Cinnamon
+* Debian 8 Jessie
+
+While there's nothing stopping you from building the application on Windows too(it should be possible without much fuss), we're not currently considering Windows as one of our primary targets. This might change in the future, once we have an official support plan for the command line client first.
+
+The application has five main tabs, of which, the first three are of particular importance:
+
+1. The **Backup** tab allows you to quickly add files and directories to backup on demand. This action is a one shot, kind of like a drop bin, for quickly putting important stuff to rest on Tarsnap.
+2. The **Archives** tab lists all of the archives that have been created using the current machine key. You can inspect, restore and delete archives from this view.
+3. The **Jobs** tab. A job is a predefined set of directories and files, as well as preferences, that you know are going to be backed up regularly. This could be your work folder, Documents, Pictures, a CV document or funny cats collection. There's no way to schedule automatic backups at this point, though we are working towards a simple solution for that, so in order to backup a job or all of your jobs, you have to open the application and initiate that manually.
+
+The other panes are Settings and Help, which are quite obvious in what they expose.
