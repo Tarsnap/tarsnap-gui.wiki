@@ -12,13 +12,13 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
     done via Tarsnappy. That log could be either a file or in the
     Sqlite DB. Also need a method to clear the Journal. \[partially done
     via the Console log, need to figure out persistence of that next\]
--   <span class="s1">Based on the Backup Journal, we could implement
+-    ~~Based on the Backup Journal, we could implement
     backup queueing, enabling the user to start several backups and have
     them execute sequentially in a queue fashion without further
-    user interaction.</span>
--   <span class="s1">Redirect QDebug output to the Console log in Help.
+    user interaction.~~
+-    ~~Redirect QDebug output to the Console log in Help.
     Carefully take into consideration the previous two Journal
-    items.
+    items.~~
 -   Can we cancel a backup once it has initiated? If yes at
     which step(s).
 -   Ability to automatically backup a job(possible approaches include
