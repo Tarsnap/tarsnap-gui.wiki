@@ -56,6 +56,7 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
     delete currently, the UI can’t recover unless a refresh is done in
     say the Browse view.
 -   Make the Job prefix(currently “Job\_”) customizable via Settings
+-   Visually indicate archives that belong to a job in the Archives tab. Also add quick jump to job details from there.
 
 
 _*striked items have been implemented_
