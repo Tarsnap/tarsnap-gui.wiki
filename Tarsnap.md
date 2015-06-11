@@ -19,6 +19,7 @@ Tarsnap is confirmed to work fine on the following platforms:
 * Ubuntu 14.04.2 LTS Trusty
 * Linux Mint 17.1 Cinnamon
 * Debian 8 Jessie
+* Debian 7 Wheezy (qtbase5-dev - wheezy-backports)
 
 While there's nothing stopping you from building and using the application on Windows(it should be possible without much tinkering), we're not currently considering Windows as one of our primary targets. This might change in the future, once we have an official support plan for the command line client first(one must use Cygwin currently).
 
