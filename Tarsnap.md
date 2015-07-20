@@ -49,6 +49,16 @@ A: Yes, current version is 0.5, these include:
 
 These will be handled in a following release.
 
+Q: Will Tarsnap GUI conflict with existing Tarsnap configuration files?
+
+A: The app doesn't know and doesn't care about any existing Tarsnap configuration files. That being said, the evaluation order should be:
+
+1. Any value passed as an argument overrides (including the ones from Tarsnap GUI)
+2. Any value in ~/.tarsnaprc overrides
+3. Any value in /etc/tarsnap.conf
+
+Any value that is not explicitly sent as argument by the GUI will default to the configuration values, so beware of that.
+
 ### Screenshots:
 
 Tarsnap strives towards native look and feel for all supported desktops.
