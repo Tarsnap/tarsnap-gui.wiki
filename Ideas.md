@@ -19,10 +19,10 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
 -    ~~Redirect QDebug output to the Console log in Help.
     Carefully take into consideration the previous two Journal
     items.~~
--   Can we cancel a backup once it has initiated? If yes at
-    which step(s).
--   Ability to automatically backup a job(possible approaches include
-    using a daemon, inotify(QFileSystemWatcher), cron jobs).
+-   ~~Can we cancel a backup once it has initiated? If yes at
+    which step(s).~~
+-   ~~Ability to automatically backup a job(possible approaches include
+    using a daemon, inotify(QFileSystemWatcher), cron jobs).~~
 -   Use symmetric encryption to protect the machine key used locally(see
     tarsnap-keygen --passphrased). And possibly the web credentials when
     they’re going to be used to grab account info. Do we really need to
@@ -44,19 +44,19 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
 -   Relating to the previous item, would it make sense to backup the
     PersistentStore on Tarsnap(regularly or on demand) so that Jobs
     along with their settings can be easily restored?
--   Implement partially checked item support for the FilePicker
+-   ~~Implement partially checked item support for the FilePicker
     tree view. All parent directories that have at least a child item
     checked should be set to partially checked. Parents that have all
     child items checked should in turn be also fully checked. Apparently
     this is not an easy feature to implement
-    into QFileSystemModel/QTreeView.
+    into QFileSystemModel/QTreeView.~~
 -   Maybe defer removal of Archives in the UI upon a delete operation
     until the actual backend task has been confirmed(possibly visually
     disable the affected items until that). If an error occurs with a
     delete currently, the UI can’t recover unless a refresh is done in
     say the Browse view.
 -   Make the Job prefix(currently “Job\_”) customizable via Settings
--   Visually indicate archives that belong to a job in the Archives tab. Also add quick jump to job details from there.
+-   ~~Visually indicate archives that belong to a job in the Archives tab. Also add quick jump to job details from there.~~
 -   It would be nice if tarsnap-gui could automatically find existing keys. In particular,
     1. I ran the setup wizard
     2. I ran it again, with a non-advanced setup, and said I already had a key
