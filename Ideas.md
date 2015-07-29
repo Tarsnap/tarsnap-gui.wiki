@@ -4,9 +4,9 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
 -   After an on-demand backup has been completed, turn the backup button
     into a “make job” button that creates a job out of the current
     Backup view selections. (maybe use QToolButton)
--   Add a “backup all” button to the Jobs view, that backs up all of the
+-   ~~Add a “backup all” button to the Jobs view, that backs up all of the
     Jobs sequentially in one shot. (at the moment the user can select
-    all jobs and right click -&gt; backup)
+    all jobs and right click -&gt; backup)~~
 -   Backup Journal: We need some view (in Help maybe or accessible
     from there) that enables the user to review a log of the backups
     done via Tarsnappy. That log could be either a file or in the
