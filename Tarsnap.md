@@ -1,4 +1,4 @@
-![Tarsnap logo](http://www.tarsnap.com/header.png)
+![Tarsnap logo](http://www.tarsnap.com/images/header.png)
 
 ### Overview
 
@@ -63,12 +63,12 @@ Any value that is not explicitly sent as argument by the GUI will default to the
 
 Tarsnap strives towards native look and feel for all supported desktops.
 
-![](https://www.dropbox.com/s/y58qunnw877et7o/Tarsnap-v0.5-OSX-Yosemite-1.png?raw=1)
-![](https://www.dropbox.com/s/p0bq9yk9y4uy4zm/Tarsnap-v0.5-OSX-Yosemite-2.png?raw=1)
-![](https://www.dropbox.com/s/3uc43stpftjx7ks/Tarsnap-v0.5-OSX-Yosemite-3.png?raw=1)
-![](https://www.dropbox.com/s/66nx24w13t0ceql/Tarsnap-v0.5-OSX-Yosemite-4.png?raw=1)
-![](https://www.dropbox.com/s/zdjc9ar6ramxeyg/Tarsnap-v0.5-OSX-Yosemite-5.png?raw=1)
-![](https://www.dropbox.com/s/4h7jj3o2id1wsji/Tarsnap-v0.5-Ubuntu-15.04-1.png?raw=1)
-![](https://www.dropbox.com/s/lx9bdjqgz3046ei/Tarsnap-v0.5-Ubuntu-15.04-2.png?raw=1)
-![](https://www.dropbox.com/s/pofdw0qvsqxeedu/Tarsnap-v0.5-Debian-8-1.png?raw=1)
-![](https://www.dropbox.com/s/r30zke3tqgt03lw/Tarsnap-v0.5-Debian-8-2.png?raw=1)
+![](http://i.imgur.com/DZgJIm3.png)
+![](http://i.imgur.com/F5IeKsC.png)
+![](http://i.imgur.com/m7IgcT7.png)
+![](http://i.imgur.com/Ke3p4p5.png)
+![](http://i.imgur.com/K5bThbk.png)
+![](http://i.imgur.com/Kr5seW4.png)
+![](http://i.imgur.com/SBDWFyT.png)
+![](http://i.imgur.com/2NogRf1.png)
+![](http://i.imgur.com/o8SJUoQ.png)
