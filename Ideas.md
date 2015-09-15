@@ -29,8 +29,8 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
     password protect the keys for Tarsnappy? Is this too much trouble
     without using the local OS creds store? Maybe wait until user
     feedback demands this.
--   Setting to ignore system and/or dot files(.DS\_Store on OS
-    X, etc..). Global setting and possibly per individual backup/job?
+-   ~~Setting to ignore system and/or dot files(.DS\_Store on OS
+    X, etc..). Global setting and possibly per individual backup/job?~~
 -   Add alternate timestamp formats in Settings(20.01.2015\_18:51:36 ,
     20/01/2015/18:51:36 , 01/20/2015 , etc..) and allow the user to
     select which ever he/she likes.
@@ -50,11 +50,11 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
     child items checked should in turn be also fully checked. Apparently
     this is not an easy feature to implement
     into QFileSystemModel/QTreeView.~~
--   Maybe defer removal of Archives in the UI upon a delete operation
+-   ~~Maybe defer removal of Archives in the UI upon a delete operation
     until the actual backend task has been confirmed(possibly visually
     disable the affected items until that). If an error occurs with a
     delete currently, the UI can’t recover unless a refresh is done in
-    say the Browse view.
+    say the Browse view.~~
 -   Make the Job prefix(currently “Job\_”) customizable via Settings
 -   ~~Visually indicate archives that belong to a job in the Archives tab. Also add quick jump to job details from there.~~
 -   It would be nice if tarsnap-gui could automatically find existing keys. In particular,
