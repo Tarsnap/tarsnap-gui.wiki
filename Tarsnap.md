@@ -33,18 +33,22 @@ The remaining panes are Settings and Help, which are hopefully obvious enough in
 
 ### FAQ
 
+Q: I found a bug and I have details, where should I report them.
+
+A: Please use either [GitHub issues](https://github.com/Tarsnap/tarsnap-gui/issues) or the [tarsnap-users](http://www.tarsnap.com/lists.html) mail list. The first avenue is the preferred one.
+
 Q: How do I back up files owned by the super user (root or admin)?
 
 A: This is most easily achieved launching the app using the sudo command. However there's one distribution specific caveat that you should be aware of. Ubuntu for e.g. will maintain the regular user's $HOME directory environment variable upon sudo and thus the sudo'ed Tarsnap will use your existing user profile(the prefs and the jobs). Most other distributions don't do that, they clear the environment variables before launching the sudo'ed Tarsnap and you'll be presented with the Setup Wizard to define a new profile for the super user. In order to suppress that behavior(unless you do want to have a separate profile for root) you have to call sudo with the -E parameter. Example: sudo -E ./tarsnap-gui;
 
-Q: I found a bug and I have details, where should I report them.
-
-A: Please use either [GitHub issues](https://github.com/Tarsnap/tarsnap-gui/issues) or the [tarsnap-users](http://www.tarsnap.com/lists.html) mail list. The first avenue is the preferred one.
+Q: Can I schedule automatic Job backups?
+A: Yes, with some manual work. This is controlled by the "Include in scheduled backups" job option and the --jobs command line parameter. Running the application with --jobs will back up any jobs that have the aforementioned setting checked, in sequential order. No UI is displayed for this, log is sent to stdout/stderr and desktop notifications are enabled so you can notice when backups are running. So queueing automatic job backups could be as simple as creating a cron task executing "/path/to/tarsnap-gui -j" at your preferred time intervals or cadence. Cron is just an example, you can use whatever scheduler you want or have available on your platform with this simple method. More details into this have been outlined in an e-mail to the list. http://mail.tarsnap.com/tarsnap-users/msg01134.html 
 
 Q: Are there any caveats for the current version?
 
 A: Yes, current version is 0.7, these include:
 * If there are non-fatal warnings issued during a backup create operation(like tar's "Permission denied - exit delayed") from the Tarsnap client and the process returns a non-zero exit code, the app will consider the backup operation failed, despite the fact that the archive has been created nonetheless. In order to recover from this condition, you have to switch to the Archives tab and force reload the Archives list (Ctrl+r) so the new Archive will appear in the list;
+
 These will be handled in a following release.
 
 Q: Will Tarsnap GUI conflict with existing Tarsnap configuration files?
