@@ -43,10 +43,8 @@ A: Please use either [GitHub issues](https://github.com/Tarsnap/tarsnap-gui/issu
 
 Q: Are there any caveats for the current version?
 
-A: Yes, current version is 0.5, these include:
-* There's no way to cancel a backup that has been started from within the app. You can kill the child tarsnap process yourself though;
+A: Yes, current version is 0.7, these include:
 * If there are non-fatal warnings issued during a backup create operation(like tar's "Permission denied - exit delayed") from the Tarsnap client and the process returns a non-zero exit code, the app will consider the backup operation failed, despite the fact that the archive has been created nonetheless. In order to recover from this condition, you have to switch to the Archives tab and force reload the Archives list (Ctrl+r) so the new Archive will appear in the list;
-
 These will be handled in a following release.
 
 Q: Will Tarsnap GUI conflict with existing Tarsnap configuration files?
