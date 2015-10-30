@@ -34,13 +34,13 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
 -   Add alternate timestamp formats in Settings(20.01.2015\_18:51:36 ,
     20/01/2015/18:51:36 , 01/20/2015 , etc..) and allow the user to
     select which ever he/she likes.
--   Job restore mechanism on fresh installations. Currently job archives
+-   ~~Job restore mechanism on fresh installations. Currently job archives
     are of the *Job\_%Jobname%\_timestamp* format. We can reconstruct
     jobs based only on that piece of knowledge with
     careful consideration. However we aren’t going to be able to restore
     job settings without an actual backup of the persistent store db to
     tarsnap remote. Maybe also offer to “bind” existing archives that
-    match a job’s name format, when adding a new job?
+    match a job’s name format, when adding a new job?~~
 -   Relating to the previous item, would it make sense to backup the
     PersistentStore on Tarsnap(regularly or on demand) so that Jobs
     along with their settings can be easily restored?
