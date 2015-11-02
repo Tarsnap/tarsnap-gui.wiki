@@ -57,11 +57,7 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
     say the Browse view.~~
 -   Make the Job prefix(currently “Job\_”) customizable via Settings
 -   ~~Visually indicate archives that belong to a job in the Archives tab. Also add quick jump to job details from there.~~
--   It would be nice if tarsnap-gui could automatically find existing keys. In particular,
-    1. I ran the setup wizard
-    2. I ran it again, with a non-advanced setup, and said I already had a key
-    3. it prompts me to locate the machine key. I can manually select ~/.local/share/Tarsnap Backup Inc/blah_2015-06-03-14-46-43 , but it would be nice if it automatically selected this. (or at least, auto-detected it and asked me to confirm it's the correct key).
-
-    (I don't expect the GUI to search every directory, but I think that checking its default directory would be a nice thing to add)
+-   ~~It would be nice if tarsnap-gui could automatically find existing keys.
+    (I don't expect the GUI to search every directory, but I think that checking its default directory would be a nice thing to add)~~
 
 _*striked items have been implemented_
