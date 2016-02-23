@@ -7,11 +7,11 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
 -   ~~Add a “backup all” button to the Jobs view, that backs up all of the
     Jobs sequentially in one shot. (at the moment the user can select
     all jobs and right click -&gt; backup)~~
--   Backup Journal: We need some view (in Help maybe or accessible
+-   ~~Backup Journal: We need some view (in Help maybe or accessible
     from there) that enables the user to review a log of the backups
     done via Tarsnappy. That log could be either a file or in the
     Sqlite DB. Also need a method to clear the Journal. \[partially done
-    via the Console log, need to figure out persistence of that next\]
+    via the Console log, need to figure out persistence of that next\]~~
 -    ~~Based on the Backup Journal, we could implement
     backup queueing, enabling the user to start several backups and have
     them execute sequentially in a queue fashion without further
