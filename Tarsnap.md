@@ -12,7 +12,7 @@ For help on installing the Tarsnap command line client programs visit [tarsnap.c
 
 Currently there are no prebuilt packages available for either the Tarsnap command line programs nor the GUI. This might change in the near future. Follow the instructions in the INSTALL file to build the application for your system.
 
-Tarsnap is confirmed to work fine on the following platforms:
+Tarsnap GUI is confirmed to work fine on the following minimum versions of the supported Operating Systems:
 * OS X Yosemite
 * FreeBSD 10.1
 * Ubuntu 15.04 Vivid
@@ -30,6 +30,8 @@ The application has five main tabs, of which, the first three are of particular 
 3. The **Jobs** tab. A job is a predefined set of directories and files, as well as preferences, that you know are going to be backed up regularly. This could be your work folder, Documents, Pictures, a CV document or funny cats collection. There's no way to schedule automatic backups at this point, though we are working towards a simple solution for that, so in order to backup a job or all of your jobs, you have to open the application and attend to that manually.
 
 The remaining panes are Settings and Help, which are hopefully obvious enough in what they expose. Two other bonus reasons for using the app include a Setup Wizard that helps you get up and running on a fresh system quickly and queued operations, you can issue several backup and/or delete operations in a single go and they'll all be handled on a first come first served fashion.
+
+For a tutorial to help you get started quickly you can take a look at [Using Tarsnap GUI on OS X](http://shinnok.com/rants/2016/02/19/using-tarsnap-gui-on-os-x/).
 
 ### FAQ
 
