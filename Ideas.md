@@ -55,7 +55,6 @@ This page collects ideas and other cool things that Tarsnap GUI could or should 
     disable the affected items until that). If an error occurs with a
     delete currently, the UI can’t recover unless a refresh is done in
     say the Browse view.~~
--   Make the Job prefix(currently “Job\_”) customizable via Settings
 -   ~~Visually indicate archives that belong to a job in the Archives tab. Also add quick jump to job details from there.~~
 -   ~~It would be nice if tarsnap-gui could automatically find existing keys.
     (I don't expect the GUI to search every directory, but I think that checking its default directory would be a nice thing to add)~~
