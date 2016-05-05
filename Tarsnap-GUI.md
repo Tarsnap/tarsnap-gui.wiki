@@ -69,12 +69,12 @@ Any value that is not explicitly sent as argument by the GUI will default to the
 
 Tarsnap strives towards native look and feel for all supported desktops.
 
-![](http://i.imgur.com/vy4sIVP.png)
-![](http://i.imgur.com/exBqxA3.png)
-![](http://i.imgur.com/6Zjmeoh.png)
-![](http://i.imgur.com/cvlxsyR.png)
-![](http://i.imgur.com/oJg5kZs.png)
-![](http://i.imgur.com/c0YuBew.png)
+![](http://i.imgur.com/Txhbsir.png)
+![](http://i.imgur.com/eaf9kFC.png)
+![](http://i.imgur.com/CmxVbrh.png)
+![](http://i.imgur.com/o0YltGk.png)
+![](http://i.imgur.com/3Mt7hkz.png)
+![](http://i.imgur.com/oiaYfm2.png)
 ![](http://i.imgur.com/Kr5seW4.png)
 ![](http://i.imgur.com/SBDWFyT.png)
 ![](http://i.imgur.com/2NogRf1.png)
