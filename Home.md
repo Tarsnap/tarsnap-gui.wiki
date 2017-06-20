@@ -42,7 +42,7 @@ A: Please use either [GitHub issues](https://github.com/Tarsnap/tarsnap-gui/issu
 
 Q: How do I back up files owned by the super user (root or admin)?
 
-A: This is most easily achieved launching the app using the sudo command. However there's one distribution specific caveat that you should be aware of. Ubuntu for e.g. will maintain the regular user's $HOME directory environment variable upon sudo and thus the sudo'ed Tarsnap will use your existing user profile(the prefs and the jobs). Most other distributions don't do that, they clear the environment variables before launching the sudo'ed Tarsnap and you'll be presented with the Setup Wizard to define a new profile for the super user. In order to suppress that behavior(unless you do want to have a separate profile for root) you have to call sudo with the -E parameter. Example: sudo -E ./tarsnap-gui;
+A: This is most easily achieved launching the app using the sudo command. However there's one distribution specific caveat that you should be aware of. Ubuntu for e.g. will maintain the regular user's $HOME directory environment variable upon sudo and thus the sudo'ed Tarsnap will use your existing user profile(the prefs and the jobs). Most other distributions don't do that, they clear the environment variables before launching the sudo'ed Tarsnap and you'll be presented with the Setup Wizard to define a new profile for the super user. In order to suppress that behavior(unless you do want to have a separate profile for root) you have to call sudo with the -E parameter. Example: `sudo -E ./tarsnap-gui`;
 
 Q: Can I schedule automatic Job backups?
 
@@ -53,21 +53,21 @@ Q: Are there any caveats for the current version?
 A: Yes, current version is 0.9, these include:
 * If there are non-fatal warnings issued during a backup create operation(like tar's "Permission denied - exit delayed") from the Tarsnap client and the process returns a non-zero exit code, the app will consider the backup operation failed, despite the fact that the archive has been created nonetheless. In order to recover from this condition, you have to switch to the Archives tab and force reload the Archives list (Ctrl+r) so the new Archive will appear in the list;
 
-These will be handled in a following release.
+These caveats will be handled in a following release.
 
 Q: Will Tarsnap GUI conflict with existing Tarsnap configuration files?
 
-A: The app doesn't know and doesn't care about any existing Tarsnap configuration files. That being said, the evaluation order should be:
+A: The app doesn't know and doesn't care about any existing Tarsnap configuration files by default. That being said, the evaluation order should be:
 
 1. Any value passed as an argument overrides (including the ones from Tarsnap GUI)
 2. Any value in ~/.tarsnaprc overrides
 3. Any value in /etc/tarsnap.conf
 
-Any value that is not explicitly sent as argument by the GUI will default to the configuration values, so beware of that. If you want the application to ignore all config files you can enable the "Ignore default configuration files" checkbox in Settings -> Advanced pane.
+Any value that is not explicitly sent as argument by the GUI to the CLI will default to the rc and conf configuration values, if any, so beware of that. By defeault the application will ignore CLI configuration files to avoid unpleasant surprises on your end. If you want to change that you can uncheck the "Ignore default configuration files" checkbox in Settings -> Backup pane.
 
 ### Screenshots:
 
-Tarsnap strives towards native look and feel for all supported desktops.
+Tarsnap strives towards native look and feel for all supported desktops:
 
 ![](http://i.imgur.com/Txhbsir.png)
 ![](http://i.imgur.com/eaf9kFC.png)
