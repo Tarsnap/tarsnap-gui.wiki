@@ -70,12 +70,12 @@ Any value that is not explicitly sent as argument by the GUI to the CLI will def
 Tarsnap strives towards native look and feel for all supported desktops:
 
 Tarsnap GUI on macOS:
-![](http://imgur.com/k5rJHgs)
-![](http://imgur.com/4XMPBGD)
-![](http://imgur.com/bwVfSia)
-![](http://imgur.com/TPFv2pN)
-![](http://imgur.com/bUEpDx3)
-![](http://imgur.com/EtSoW7g)
+![](http://i.imgur.com/k5rJHgs)
+![](http://i.imgur.com/4XMPBGD)
+![](http://i.imgur.com/bwVfSia)
+![](http://i.imgur.com/TPFv2pN)
+![](http://i.imgur.com/bUEpDx3)
+![](http://i.imgur.com/EtSoW7g)
 Tarsnap GUI on Ubuntu:
 ![](http://i.imgur.com/Kr5seW4.png)
 ![](http://i.imgur.com/SBDWFyT.png)
