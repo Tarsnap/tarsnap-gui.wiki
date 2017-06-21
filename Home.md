@@ -65,9 +65,9 @@ A: The app doesn't know and doesn't care about any existing Tarsnap configuratio
 
 Any value that is not explicitly sent as argument by the GUI to the CLI will default to the rc and conf configuration values, if any, so beware of that. By defeault the application will ignore CLI configuration files to avoid unpleasant surprises on your end. If you want to change that you can uncheck the "Ignore default configuration files" checkbox in Settings -> Backup pane.
 
-### Screenshots:
+### Screenshots
 
-Tarsnap strives towards native look and feel for all supported desktops:
+Tarsnap strives towards native look and feel for all supported desktops.
 
 Tarsnap GUI on macOS:
 ![](http://i.imgur.com/k5rJHgs.png)
