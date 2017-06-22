@@ -11,7 +11,7 @@ Clicking on Yes, will register Tarsnap GUI with Launchd service on macOS to run 
 ![](http://i.imgur.com/pq5Vwp3.jpg)
 ![](http://i.imgur.com/6kKmzYC.jpg)
 
-Next time when the automated backup schedule will fire, all of the Jobs that have scheduling enabled will be backed up and a different timestamp will be kept on record for the Daily, Weekly and Monthly routines. From then on your Jobs will be backed up accordingly every-time Tarsnap GUI is invoked by the system scheduler or manually via the `--jobs` parameter. On MacOS this happens every day at 10am and on crond enabled Unixes every 30 minutes. For more on this as well as how to manually adjust when scheduled Tarsnap GUI is fired proceed to the following section.
+Next time when the automated backup schedule will fire, all of the Jobs that have scheduling enabled will be backed up and a different timestamp will be kept on record for the Daily, Weekly and Monthly routines. From then on your Jobs will be backed up accordingly every-time Tarsnap GUI is invoked by the system scheduler or manually via the `--jobs` parameter. On MacOS this happens every day at 10am and on crond enabled Unixes every 30 minutes. We recommend enabling `Show desktop notifications` and `Save Console Log` options in Settings -> Application so that you'll be notified when Tarsnap is working on your system as well as keep a detailed Console log on record. The Journal log is keeping track of scheduled activity too. For more on this as well as how to manually adjust when scheduled Tarsnap GUI is fired proceed to the following section.
 
 # System integration & manual adjustments
 
