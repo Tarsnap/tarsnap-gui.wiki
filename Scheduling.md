@@ -15,4 +15,26 @@ Next time when the automated backup schedule will fire, all of the Jobs that hav
 
 # System integration & manual adjustments
 
+Since Tarsnap GUI aims at being very slim, efficient and non-intrusive, it schedules automated Job backups without the need for a always running daemon or applet on your system. In order to do this, it has to register with some form of task scheduling available on your platform. On macOS this would be the [Launchd service](https://developer.apple.com/library/content/documentation/MacOSX/Conceptual/BPSystemStartup/Chapters/CreatingLaunchdJobs.html) and on Linux that would be Cron. In order to achieve this the Tarsnap GUI executable has a command line parameter called `–jobs`:
+
+     Usage: ./Tarsnap [options]
+     Tarsnap GUI - Online backups for the truly lazy
+     Options:
+      -h, --help                 Displays this help.
+      -v, --version              Displays version information.
+      -j, --jobs                 Executes all Jobs sequentially that have the
+                                 \'Automatic backup schedule\' option enabled. The
+                                 application runs headless and useful information is
+                                 printed to standard out and error.
+
+Whenever Tarsnap GUI is executed with the --jobs parameter it will sequentially go through all the Jobs that have scheduling enabled, compare current timestamp with the stored Daily, Weekly and Monthly timestamps respectively and execute backups as needed. This happens silently, unless you enabled desktop notifications in Settings -> Application pane (highly recommended). Now to ensure automatic backups for your scheduled Jobs one has to schedule `tarsnap-gui --jobs` to execute as often as needed on his system in order to make sure that the minimum cadence of one Day doesn't get skipped for any reason. The application can do that for you on macOS and cron enabled Unixes using the `Enable/Disable Job scheduling` buttons in Settings -> Backup. Let's take a look at how that is achieved for each platform next.
+
+### MacOS
+Launchd on MacOS is the perfect scheduling mechanism. One because it's simple, second because it can be automated and third because it doesn't skip scheduled invocations if your system was powered off, sleeping or hibernating at the time when the timer should have fired.
+When you enabled Job scheduling via the Settings -> Backup pane, all Tarsnap GUI has to do is place a crafted plist launchd service file in `~/Library/LaunchAgents/com.tarsnap.gui.plist` and enable it with `launchctl load ../com.tarsnap.gui.plist && launchctl start com.tarsnap.gui`. Here's an example launchd service file:
+
+https://gist.github.com/shinnok/6897d2714c32ee4f95f1722139df4581
+
+### *Unix
+
 # Troubleshooting & FAQ
