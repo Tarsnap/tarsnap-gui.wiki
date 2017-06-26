@@ -47,12 +47,11 @@ Please keep in mind that if you disable/enable automatic Job scheduling from wit
 On Linux and *BSDs we're stuck with CRON for non-superuser scheduling. The biggest caveat with using CRON for scheduling backups is that CRON won't defer missed scheduled invocations if your system was powered off, sleeping or hibernating at the time when the timer should have fired. That also implies that if your system is always powered off when the backups should fire, say 10AM, then your system will never be backed up. In order to get around this issue we have to use a schedule cadence that will fire often and many times during the day. In my testing the best bet is to schedule `tarsnap-gui --jobs` at every 30 minutes. This is the biggest time increment that ensures backups will fire for 99% of use cases and that is easy to do via a single line CRONTAB.
 
 When you enable Job scheduling via the Settings -> Backup pane on Ubuntu for e.g. the app will add the following block to the current user's crontab:
-`
-#BEGIN Tarsnap GUI - DO NOT EDIT THIS BLOCK MANUALLY
-# For help, see: https://github.com/Tarsnap/tarsnap-gui/wiki/Scheduling
-*/30 * * * * /usr/bin/env  DISPLAY=:0 XAUTHORITY=/home/shinnok/.Xauthority /home/shinnok/Work/tarsnap-gui/tarsnap-gui --jobs
-#END Tarsnap GUI - DO NOT EDIT THIS BLOCK MANUALLY
-`
+
+    #BEGIN Tarsnap GUI - DO NOT EDIT THIS BLOCK MANUALLY
+    # For help, see: https://github.com/Tarsnap/tarsnap-gui/wiki/Scheduling
+    */30 * * * * /usr/bin/env  DISPLAY=:0 XAUTHORITY=/home/shinnok/.Xauthority /home/shinnok/Work/tarsnap-gui/tarsnap-gui --jobs
+    #END Tarsnap GUI - DO NOT EDIT THIS BLOCK MANUALLY
 
 The `DISPLAY` & `XAUTHORITY` variables are used to enable desktop notifications for tarsnap-gui when running in the background. Their values are copied from the environment when you enable scheduling from Settings and are hardcoded when written to CRONTAB. If any of that is due to change for whatever reason on your system you can update their values with the appropriate ones either manually via `crontab -e` or by disabling and then reenabling scheduling from within the app.
 
