@@ -31,9 +31,16 @@ Whenever Tarsnap GUI is executed with the --jobs parameter it will sequentially 
 
 ### MacOS
 Launchd on MacOS is the perfect scheduling mechanism. One because it's simple, second because it can be automated and third because it doesn't skip scheduled invocations if your system was powered off, sleeping or hibernating at the time when the timer should have fired.
-When you enabled Job scheduling via the Settings -> Backup pane, all Tarsnap GUI has to do is place a crafted plist launchd service file in `~/Library/LaunchAgents/com.tarsnap.gui.plist` and enable it with `launchctl load ../com.tarsnap.gui.plist && launchctl start com.tarsnap.gui`. Here's an example launchd service file:
+When you enable Job scheduling via the Settings -> Backup pane, all Tarsnap GUI has to do is place a crafted plist launchd service file in `~/Library/LaunchAgents/com.tarsnap.gui.plist` and enable it with `launchctl load ../com.tarsnap.gui.plist && launchctl start com.tarsnap.gui`. Here's an example launchd service file:
 
 https://gist.github.com/shinnok/6897d2714c32ee4f95f1722139df4581
+
+The default Tarsnap GUI launchd service file tells macOS's Launchd daemon to launch `tarsnap-gui --jobs` every day at 10AM sharp. If your system was shut down or in hibernation during that time, Launchd is smart enough to invoke tarsnap-gui with the next opportunity. Also missed timers don't accrue and this is perfect for our case. One manual adjustment that I foresee some people will make to this service file is to move the default 10AM scheduling to something more appropriate for your use case. Maybe you're just arriving at work at that time or are usually in running some heavy duty work on your system often at that specific time, so in order to move the backup time to something more appropriate all you need to do is:
+1. Edit the `StartCalendarInterval` key in `~/Library/LaunchAgents/com.tarsnap.gui.plist` to something that suits you best;
+2. Execute:
+`launchctl load ../com.tarsnap.gui.plist && launchctl start com.tarsnap.gui`
+
+Please keep in mind that if you disable/enable automatic Job scheduling from within Tarsnap GUI Settings pane, the default service file will overwrite your modified service file, thus you'll have to go through these steps again. I'll implement the possibility to do this from within the app in a following release.
 
 ### *Unix
 
