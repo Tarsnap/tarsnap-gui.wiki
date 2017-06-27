@@ -58,3 +58,18 @@ The `DISPLAY` & `XAUTHORITY` variables are used to enable desktop notifications 
 For the sakes of discussion, the other cross-distribution alternative for scheduling tarsnap-gui, one that would have been more similar to the macOS Launchd service, would have been to place a wrapper shell script in `/etc/cron.daily`. On most Linux distributions scheduling tasks via that cron.daily would ensure deferred invocation, however that method would require super-user (root) access when enabling automated backups at least. On BSD similar functionality is exposed via the `/etc/periodic` scheduling system. If you'd prefer having tarsnap-gui to run only once daily, you can easily enable scheduling manually using this method.
 
 # Troubleshooting & FAQ
+
+If you have trouble with your scheduled backups, the first step towards investigating this is to enable the _Save Console Log_ option in _Settings -> Application_. On that note, it's also recommended to enable the _Show desktop notifications_ option, so that you'll know when Tarsnap is working on your system and if it the backups fire at the appropriate times.
+
+If your notifications don't show up and if the Console Log is empty, it might be a good time to open the application, verify the _Journal Log_ (click the arrow in the status bar) and then try a manual backup for any of your Jobs and see if that works for you. If that goes well, the third step would be to try out `tarsnap-gui --jobs` at the command-line. Fire up a terminal, remember where you placed the Tarsnap GUI binary and execute it like so (MacOS example):
+
+    $./Tarsnap.app/Contents/MacOS/Tarsnap --jobs
+    ../tarsnap-gui/src/translator.cpp(23): System language is  English
+    ../tarsnap-gui/src/taskmanager.cpp(463): Daily:  false
+    ../tarsnap-gui/src/taskmanager.cpp(464): Next daily:  Wed Jun 28 2017
+    ../tarsnap-gui/src/taskmanager.cpp(466): Weekly:  false
+    ../tarsnap-gui/src/taskmanager.cpp(467): Next weekly:  Sun Jul 2 2017
+    ../tarsnap-gui/src/taskmanager.cpp(469): Monthly:  false
+    ../tarsnap-gui/src/taskmanager.cpp(470): Next monthly:  Sat Jul 1 2017
+
+If your backups haven't fired in a while, Tarsnap should proceed with the backups as usual. If they don't, verify the printed timestamps and look for any DEBUG warning or error messages in the output. That might be a good time to get in touch [with us](https://github.com/Tarsnap/tarsnap-gui/wiki#faq), please make sure you include all the platform info, steps to reproduce and Tarsnap output in your report.
