@@ -80,7 +80,10 @@ Tarsnap GUI on macOS:
 
 Tarsnap GUI on Ubuntu:
 
-![](http://i.imgur.com/3GJPOgC.png)
-![](http://i.imgur.com/UoK1pCd.png)
-![](http://i.imgur.com/cEgm1xm.png)
-![](http://i.imgur.com/9ZHLFZo.png)
+![](http://i.imgur.com/rWLTz65.png)
+![](http://i.imgur.com/zxTv2jj.png)
+![](http://i.imgur.com/SK9EyMz.png)
+![](http://i.imgur.com/nHwPv4N.png)
+![](http://i.imgur.com/is0Ecdp.png)
+![](http://i.imgur.com/9lo86vg.png)
+![](http://i.imgur.com/vd3LmUC.png)
