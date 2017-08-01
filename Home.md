@@ -77,6 +77,7 @@ Tarsnap GUI on macOS:
 ![](http://i.imgur.com/TPFv2pN.png)
 ![](http://i.imgur.com/bUEpDx3.png)
 ![](http://i.imgur.com/EtSoW7g.png)
+![](http://i.imgur.com/SPHDF4n.png)
 
 Tarsnap GUI on Ubuntu:
 
