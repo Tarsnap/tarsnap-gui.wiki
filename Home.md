@@ -14,7 +14,7 @@ Currently there are no prebuilt packages available for Tarsnap GUI, this will ch
 
 Tarsnap GUI is confirmed to build and work fine on the following base versions of Operating Systems:
 * OS X Yosemite
-* FreeBSD 10.1
+* FreeBSD 11.1
 * NetBSD 7.0 & OpenBSD 6.0
 * Ubuntu 14.04 LTS Trusty & latest 17.04 Zesty
 * Linux Mint & Mate 17.1 Cinnamon
